@@ -11,6 +11,3 @@
 
 * **Issue 4 [Yannick]** : PSWM -> why not use HMMer?<br>
 [Monica]: Yes, it's an option to take into consideration.
-
-
-lalala
