@@ -2,6 +2,8 @@
 
 * **TODO 2** : Prepare some BLAST alignment to be used in several tests and algorithm comparisons.
 
+* **TODO 3** : YAML format
+
 * **Issue 1** : BLAST output gives only the part of the gene from the database that matches the input sequence. However, I need the whole gene (with a sub-sequence that matches). Do something to get the whole gene, not partial gene.
 
 * **Issue 2** : Test if T distribution works for length analysis. Decide what method to use in length validation.
