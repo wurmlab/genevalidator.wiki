@@ -2,7 +2,7 @@
 <br>[DONE]: ruby overall tutorials, optparse use, wrote some implementation
 
 * **TODO 2** : Prepare some BLAST alignment to be used in several tests and algorithm comparisons.
-<br>--- Yannick suggested some databases
+<br>--- Yannick suggested some databases<br>
 [1] http://www.antgenomes.org/downloads/SI2.2.3.fa.zip<br>
 [2] ftp://ftp.ensembl.org/pub/release-71/fasta/ornithorhynchus_anatinus/<br>
 [3] http://hymenopteragenome.org/nasonia/nasonia_genome_consortium/data/Nvit_OGSv1.2_rna.fa.gz<br>
