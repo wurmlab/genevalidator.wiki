@@ -8,6 +8,7 @@
 [3] http://hymenopteragenome.org/nasonia/nasonia_genome_consortium/data/Nvit_OGSv1.2_rna.fa.gz<br>
 
 * **TODO 3** : YAML format
+* **TODO 4** : Project Homepage on Wiki
 
 * **Issue 1** : BLAST output gives only the part of the gene from the database that matches the input sequence. However, I need the whole gene (with a sub-sequence that matches). Do something to get the whole gene, not partial gene.
 <br><br>[Solution]: Accession number of the genes and whole gene lengths are given in the BLAST output. In order to get the whole reference gene, blastdbcmd can be called, but the search database may be download on the local computer (which I did). But for the moment I use blastn and blastp with -remote option. Parameters used in command line call are the same with the default parameters used in blast web interface (except e-value which is set to 1e-5). Still have problems with sc-match and sc-mismatch parameters, which cannot be set via command line call.
