@@ -12,10 +12,19 @@
 </tr>
 <tr>
 <td>
-* hviw
-* gbwi
+<ul>
+<li>First item
+<li>Second item
+<li>Third item
+</ul> 
 </td>
-         <td> </td>
+         <td> 
+<ul>
+<li>    Develop the skeleton of the application 
+<li>    Start working with XML input for the beginning (the output from BLAST) 
+<li>    Start creating test input sets
+<li>   Input validation (OptParse Ruby library)
+</ul></td>
          <td> </td>
          <td> </td>
 </tr>
