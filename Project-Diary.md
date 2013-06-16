@@ -11,7 +11,7 @@
          <th colspan="4">Week 1: 17-21 June</th>
 </tr>
 <tr>
-<td valign="top">
+<td valign="top" align = "left">
 <ul>
 <li> Setup standalone BLAST and nr (non-redundant) NCBI database
 <li> Arguments validation (with Ruby OptParse)
@@ -19,7 +19,7 @@
 <li> Hierarchical clustering of the reference sequence lengths
 </ul> 
 </td>
-         <td valign="top"> 
+         <td valign="top"  align = "left"> 
 <ul>
 <li>    Develop the skeleton of the application 
 <li>    Parse the XML output of BLAST
@@ -27,12 +27,12 @@
 <li>    Populate the data structures used for predicted and reference sequences: length, sequence, alignment, database, gene name, species, type, hit ratio, E-value
 <li>    Create some dataset with some relevant input tests
 </ul></td>
-         <td valign="top"> 
+         <td valign="top" align = "left"> 
 <ul>
 <li> Sometimes command line BLAST output is truncated.
 </ul>
 </td>
-         <td valign="top"> 
+         <td valign="top" align = "left"> 
 <ul>
 <li>Databases with predicted genes<br>
 [1] <a href = "http://www.antgenomes.org/downloads/SI2.2.3.fa.zip"> proteins </a> <br>
@@ -42,8 +42,8 @@
 </td>
 </tr>
 
-<tr>
-         <th colspan="4">
+<tr align = "left">
+         <th colspan="4" align = "left">
 <b>Project progress:</b>
 <ul>
 <li><b>Monday: ...</b>
