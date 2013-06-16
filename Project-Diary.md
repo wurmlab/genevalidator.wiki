@@ -25,7 +25,7 @@
 <li>    Parse the XML output of BLAST
 <li>    Get get gene by accession number from each reference gene (blastdbcmd)
 <li>    Populate the data structures used for predicted and reference sequences: length, sequence, alignment, database, gene name, species, type, hit ratio, E-value
-<li>    Get some relevant input tests
+<li>    Create some dataset with some relevant input tests
 </ul></td>
          <td valign="top"> 
 <ul>
