@@ -43,6 +43,19 @@
 </tr>
 
 <tr>
+         <th colspan="4">
+<b>Project progress:</b>
+<ul>
+<li><b>Monday: ...</b>
+<li><b>Tuesday: ...</b>
+<li><b>Wednesday: ...</b>
+<li><b>Thursday: ...</b>
+<li><b>Friday: ...</b>
+</ul>
+         </th>
+</tr>
+
+<tr>
          <th colspan="4">Week 2: 24-28 June</th>
 </tr>
 <tr>
