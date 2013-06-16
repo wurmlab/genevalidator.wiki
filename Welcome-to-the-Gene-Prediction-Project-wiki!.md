@@ -9,7 +9,7 @@ Meanwhile, you can [clone](https://github.com/monicadragan/gene_prediction) the 
 ### Authors
 
 * GSoC student: [Monica Dragan](swarm.cs.pub.ro/~mdragan/gsoc2013/Monica_Dragan_CV.pdf) ([email](mailto:monica.dragan@cti.pub.ro))
-* Mentors: [Anurag Priyam](https://plus.google.com/114122400102590087616/about)(anurag08priyam@gmail.com) and [Yannick Wurm](http://yannick.poulet.org/)([email](y.wurm@qmul.ac.uk)
+* Mentors: [Anurag Priyam](https://plus.google.com/114122400102590087616/about)([email](mailto:anurag08priyam@gmail.com)) and [Yannick Wurm](http://yannick.poulet.org/)([email](mailto:y.wurm@qmul.ac.uk))
 
 ### Abstract
 
