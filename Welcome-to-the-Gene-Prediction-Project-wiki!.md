@@ -8,8 +8,8 @@ Meanwhile, you can [clone](https://github.com/monicadragan/gene_prediction) the 
 
 ### Authors
 
-* GSoC student: [Monica Dragan](swarm.cs.pub.ro/~mdragan/gsoc2013/Monica_Dragan_CV.pdf)
-* Mentors: [Anurag Priyam](https://plus.google.com/114122400102590087616/about) and [Yannick Wurm](http://yannick.poulet.org/)
+* GSoC student: [Monica Dragan](swarm.cs.pub.ro/~mdragan/gsoc2013/Monica_Dragan_CV.pdf)[email](monica.dragan@cti.pub.ro)
+* Mentors: [Anurag Priyam](https://plus.google.com/114122400102590087616/about)([email](anurag08priyam@gmail.com)) and [Yannick Wurm](http://yannick.poulet.org/)([email](y.wurm@qmul.ac.uk))
 
 ### Abstract
 
