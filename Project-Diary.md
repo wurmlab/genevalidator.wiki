@@ -13,9 +13,10 @@
 <tr>
 <td>
 <ul>
-<li>First item
-<li>Second item
-<li>Third item
+<li> Setup standalone BLAST and nr (non-redundant) NCBI database
+<li> Arguments validation (with Ruby OptParse)
+<li> XML BLAST output retrieve in Ruby
+<li> Hierarchical clustering of the reference sequence lengths
 </ul> 
 </td>
          <td> 
@@ -23,10 +24,20 @@
 <li>    Develop the skeleton of the application 
 <li>    Start working with XML input for the beginning (the output from BLAST) 
 <li>    Start creating test input sets
-<li>   Input validation (OptParse Ruby library)
 </ul></td>
-         <td> </td>
-         <td> </td>
+         <td> 
+<ul>
+<li> Sometimes command line BLAST output is truncated.
+</ul>
+</td>
+         <td> 
+<ul>
+<li>Databases with predicted genes<br>
+[1] http://www.antgenomes.org/downloads/SI2.2.3.fa.zip <br>
+[2] ftp://ftp.ensembl.org/pub/release-71/fasta/ornithorhynchus_anatinus/ <br>
+[3] http://hymenopteragenome.org/nasonia/nasonia_genome_consortium/data/Nvit_OGSv1.2_rna.fa.gz 
+</ul>
+</td>
 </tr>
 
 <tr>
@@ -34,7 +45,11 @@
 </tr>
 <tr>
          <td><ul></ul></td>
-         <td><ul></ul></td>
+         <td><ul>
+<li>Parse the XML file output of BLAST
+<li>Populate the data structures used for predicted and reference sequences
+<li>Test the the application on the data test set
+</ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
 </tr>
@@ -43,30 +58,43 @@
          <th colspan="4">Week 3: 1-5 July</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><ul>
+<li>Start with multiple alignment (ClustalW)
+<li>Try and test several heuristics for multiple alignment on different data sets
+<li>Try & Test & Write Documentation
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
 <tr>
          <th colspan="4">Week 4: 8-12 July</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><ul>
+<li>Continue with multiple alignment
+<li>Build the PSWM statistical model
+<li>Try & Test & Write Documentation
+
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
 <tr>
          <th colspan="4">Week 5: 15-19 July</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><ul>
+<li><b>VALIDATION 2</b>: gaps detection in the predicted sequences
+<li>Provide relevant output score for the prediction
+<li>Provide YAML output
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
 <tr>
@@ -80,10 +108,16 @@
          <th colspan="4">Week 7: 29 July - 2 August</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><ul>
+<li><b>VALIDATION 2</b>: extra regions detection in the predicted sequences
+<li>Provide relevant output score for the prediction
+<li>Provide YAML output
+<li>Try & Test & Write Documentation
+<li><b>Prepare the midterm report</b>
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
 
@@ -91,10 +125,14 @@
          <th colspan="4">Week 8: 5-9 August</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><ul>
+<li><b>VALIDATION 3</b>: Find critical regions in the predicted gene (by alignment with the statistical model)
+<li>Provide YAML output
+<li>Try & Test & Write Documentation
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
 
@@ -102,10 +140,16 @@
          <th colspan="4">Week 9: 12-16 August</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><ul>
+<li> VALIDATION 1: Length validation
+<li> Provide relevant output score for the prediction
+<li> Provide YAML output
+<li> Try & Test & Write Documentation
+
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
 
@@ -113,10 +157,16 @@
          <th colspan="4">Week 10: 19-23 August</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><b>Deliverable 1<b><ul>
+<li>Extend the tool to accept prediction in GFF3 and FASTA format
+<li>Perform BLAST searching for each sequence type (gene/protein) from the Ruby application (use BioRuby's BLAST wrapper )
+<li>Setup BLAST databases
+<li>Create new input test data sets
+<li>Try & Test & Write Documentation
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
 
@@ -124,10 +174,14 @@
          <th colspan="4">Week 11: 26-30 August</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><ul>
+<li>Continue with BLAST
+<li>Automatically adjust BLAST parameters
+<li>Try & Test & Write Documentation
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
 
@@ -135,22 +189,35 @@
          <th colspan="4">Week 12: 2-6 September</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul></ul></td>
+         <td><ul>
+<li> Add functionality for using new reference databases specified by the user
+<li> Add online tutorials, packaging as a RubyGem
+<li> Try & Test & Write Documentation
+
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
 </tr>
 
+<tr>
+         <th colspan="4">Week 13: 9-13 September</th>
+</tr>
+<tr>
+         <td><ul></ul></td>
+         <td>
+<b>Suggested pencils down</b>
+<ul>
+<li>Testing & Documentation
+</ul></td>
+         <td><ul></ul></td>
+         <td><ul></ul></td>
+</tr>
 
 <tr>
-         <th colspan="4">Week 13: 16-20 September</th>
+         <th colspan="4">Week 12: 16-20 September</th>
 </tr>
-<tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-</tr>
+         <th colspan="4"><b>Code review.</b></th>
 
 <tr>
          <th colspan="4">Final: 23 September</th>
