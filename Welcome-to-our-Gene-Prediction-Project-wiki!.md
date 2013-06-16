@@ -26,7 +26,6 @@ The application takes as input a collection of mRNA / protein predictions (_call
 
 The main target users of this tool are the Biologists that want to validate the data obtained in their own laboratories. The application will be be easily installable as a RubyGem.
 
-<br><br>
 _More details can be found in the project's [proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/mdragan/11001)._
 
 
