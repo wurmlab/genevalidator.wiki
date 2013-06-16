@@ -54,7 +54,7 @@
 <li> Try Anurag's suggestion: clustering by start end end alignment offsets
 <li> Provide relevant YAML output
 <li> Try & Test & Write Documentation
-<li>
+
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
