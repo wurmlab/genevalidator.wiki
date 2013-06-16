@@ -3,7 +3,6 @@
 <table border="1" width = 100%>
 <tr>
          <td style="width:20%;"><b>Already DONE</b></td>
-hysdgvos
          <td style="width:20%;"><b>TODO this week</b></td>
          <td><b>Details / Potential Issues</b></td>
          <td><b>Observations / Feedback</b></td>
@@ -12,7 +11,10 @@ hysdgvos
          <th colspan="4">Week 1: 17-21 June</th>
 </tr>
 <tr>
-         <td> </td>
+<td>
+* hviw
+* gbwi
+</td>
          <td> </td>
          <td> </td>
          <td> </td>
