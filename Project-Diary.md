@@ -33,10 +33,10 @@
          <th colspan="4">Week 2: 24-28 June</th>
 </tr>
 <tr>
-         <td> </td>
-         <td> </td>
-         <td> </td>
-         <td> </td>
+         <td><ul><li><li><li></ul></td>
+         <td><ul><li><li><li></ul></td>
+         <td><ul><li><li><li></ul></td>
+         <td><ul><li><li><li></ul></td>
 </tr>
 
 <tr>
