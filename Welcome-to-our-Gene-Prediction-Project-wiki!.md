@@ -15,8 +15,8 @@ Meanwhile, you can [clone](https://github.com/monicadragan/gene_prediction) the 
 
 The goal of the project is to validate predicted genes obtained by laboratory sequencing, by computing a confidence score and suggesting possible errors and untrusted regions in the sequence. The results of the prediction validation will make evidence about how the sequencing curation may be done and can also be useful in improving / trying new approaches for gene prediction tools.
 
-**Background and Approach**
-***
+### Background and Approach
+
 Genome sequencing is now possible at almost no cost. However, obtaining accurate gene predictions remains a target hard to achieve with the existing biotechnology. The goal of this project is to create a tool  that identifies potential problems with the predicted genes, in order to make evidence about how the gene curation can be made or whether a certain predicted gene may not be considered in other analysis. Also, the prediction validation could be used for improving the results of the existing gene prediction tools.
 
 The application takes as input a collection of mRNA / protein predictions (_called **predicted sequences**_) and identifies potential problems with each sequence, by matching and comparing them with sequences available in trusted databases (_called **reference sequences**_). The tool will determine if the following errors appear in the predicted sequence: 
