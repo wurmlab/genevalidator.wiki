@@ -3,8 +3,7 @@
 <table border="1" width = 100%>
 <tr>
          <td style="width:20%;"><b>Already DONE</b></td>
-* bhgou
-* bwow
+hysdgvos
          <td style="width:20%;"><b>TODO this week</b></td>
          <td><b>Details / Potential Issues</b></td>
          <td><b>Observations / Feedback</b></td>
