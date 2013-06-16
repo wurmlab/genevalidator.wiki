@@ -5,12 +5,12 @@ Details about the project's progress during the Coding period can be found [here
 **Look forward to showing you a functional application soon!**<br>
 Meanwhile, you can [clone](https://github.com/monicadragan/gene_prediction) the last functional version of the application and read more about the project. **Your feedback is welcome!**
 
-#### Authors
+### Authors
 
 * GSoC student: [Monica Dragan](swarm.cs.pub.ro/~mdragan/gsoc2013/Monica_Dragan_CV.pdf)
 * Mentors: [Anurag Priyam](https://plus.google.com/114122400102590087616/about) and [Yannick Wurm](http://yannick.poulet.org/)
 
-#### Abstract
+### Abstract
 
 The goal of the project is to validate predicted genes obtained by laboratory sequencing, by computing a confidence score and suggesting possible errors and untrusted regions in the sequence. The results of the prediction validation will make evidence about how the sequencing curation may be done and can also be useful in improving / trying new approaches for gene prediction tools.
 
