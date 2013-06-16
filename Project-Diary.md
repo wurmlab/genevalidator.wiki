@@ -30,12 +30,12 @@
 <li> Sometimes command line BLAST output is truncated.
 </ul>
 </td>
-         <td> 
+         <td valign="bottom"> 
 <ul>
 <li>Databases with predicted genes<br>
-[1] http://www.antgenomes.org/downloads/SI2.2.3.fa.zip <br>
-[2] ftp://ftp.ensembl.org/pub/release-71/fasta/ornithorhynchus_anatinus/ <br>
-[3] http://hymenopteragenome.org/nasonia/nasonia_genome_consortium/data/Nvit_OGSv1.2_rna.fa.gz 
+[1] <a href = "http://www.antgenomes.org/downloads/SI2.2.3.fa.zip"> proteins </a> <br>
+[2] <a href = "ftp://ftp.ensembl.org/pub/release-71/fasta/"> animals </a> <br>
+[3] <a href = "http://hymenopteragenome.org/nasonia/nasonia_genome_consortium/data/Nvit_OGSv1.2_rna.fa.gz"> genes </a> 
 </ul>
 </td>
 </tr>
