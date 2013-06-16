@@ -41,7 +41,7 @@
 </ul>
 </td>
 </tr>
-
+<tr></tr>
 <tr align = "left">
          <th colspan="4" align = "left">
 <b>Project progress:</b>
@@ -54,7 +54,7 @@
 </ul>
          </th>
 </tr>
-<tr></tr>
+
 <tr>
          <th colspan="4">Week 2: 24-28 June</th>
 </tr>
