@@ -1,112 +1,11 @@
 ### Timeline
 
-<table border="1" bordercolor="#8C8989" style="background-color:#FFFFFF" width="100%" cellpadding="3" cellspacing="0">
-	<tr colspan=5>
-		Table Cell
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr colspan=5>
-		Table Cell
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr colspan=5>
-		Table Cell
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
+<table border="1">
+<tr>
+<th colspan="2">Table header</th>
+</tr>
+<tr>
+<td style="width:20%;">Table cell 1</td><td>Table cell 2</td>
+</tr>
 </table>
 
