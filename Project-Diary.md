@@ -1,6 +1,6 @@
 ### Timeline
 
-<table border="1" width = 100%>
+<table border="1" width = 100% cellspace = 0>
 <tr>
          <td><b>Already DONE</b></td>
          <td><b>TODO this week</b></td>
