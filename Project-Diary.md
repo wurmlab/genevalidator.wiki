@@ -1,6 +1,6 @@
 ### Timeline
 <table border="1" bordercolor="#8C8989" style="background-color:#FFFFFF" width="100%" cellpadding="3" cellspacing="0">
-	<tr bgcolor="#775252">
+	<tr bgcolor="Red">
 		<td>Table Cell</td>
 		<td>Table Cell</td>
 		<td>Table Cell</td>
