@@ -4,7 +4,7 @@
 <tr>
          <td><b>Already DONE</b></td>
          <td><b>TODO this week</b></td>
-         <td><b>Details / Potential Issues</b></td>
+         <td><b>Potential Issues</b></td>
          <td><b>Observations / Feedback</b></td>
 </tr>
 <tr>
@@ -22,8 +22,10 @@
          <td valign="top"> 
 <ul>
 <li>    Develop the skeleton of the application 
-<li>    Start working with XML input for the beginning (the output from BLAST) 
-<li>    Start creating test input sets
+<li>    Parse the XML output of BLAST
+<li>    Get get gene by accession number from each reference gene (blastdbcmd)
+<li>    Populate the data structures used for predicted and reference sequences: length, sequence, alignment, database, gene name, species, type, hit ratio, E-value
+<li>    Get some relevant input tests
 </ul></td>
          <td valign="top"> 
 <ul>
@@ -45,10 +47,14 @@
 </tr>
 <tr>
          <td><ul></ul></td>
-         <td><ul>
-<li>Parse the XML file output of BLAST
-<li>Populate the data structures used for predicted and reference sequences
-<li>Test the the application on the data test set
+         <td>
+<b>VALIDATION 1:</b> Length validation
+<ul>
+<li> Test the length validation on the input dataset
+<li> Try Anurag's suggestion: clustering by start end end alignment offsets
+<li> Provide relevant YAML output
+<li> Try & Test & Write Documentation
+<li>
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
@@ -60,8 +66,8 @@
 <tr>
          <td><ul></ul></td>
          <td><ul>
-<li>Start with multiple alignment (ClustalW)
-<li>Try and test several heuristics for multiple alignment on different data sets
+<li>Start with multiple alignment (ClustalW or Mafft linsi)
+<li>Compare MA algorithms on the dataset
 <li>Try & Test & Write Documentation
 </ul></td>
          <td><ul></ul></td>
@@ -75,7 +81,7 @@
          <td><ul></ul></td>
          <td><ul>
 <li>Continue with multiple alignment
-<li>Build the PSWM statistical model
+<li>Build the PSWM/HMM statistical model
 <li>Try & Test & Write Documentation
 
 </ul></td>
@@ -127,7 +133,7 @@
 <tr>
          <td><ul></ul></td>
          <td><ul>
-<li><b>VALIDATION 3</b>: Find critical regions in the predicted gene (by alignment with the statistical model)
+<li><b>VALIDATION 3</b>: Find critical regions in the predicted gene (by alignment to the statistical model)
 <li>Provide YAML output
 <li>Try & Test & Write Documentation
 </ul></td>
@@ -142,11 +148,7 @@
 <tr>
          <td><ul></ul></td>
          <td><ul>
-<li> VALIDATION 1: Length validation
-<li> Provide relevant output score for the prediction
-<li> Provide YAML output
-<li> Try & Test & Write Documentation
-
+<li> Continue with <b>VALIDATION 3</b>
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
