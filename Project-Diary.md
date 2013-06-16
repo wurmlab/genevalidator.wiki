@@ -2,8 +2,8 @@
 
 <table border="1" width = 100%>
 <tr>
-         <td style="width:20%;"><b>Already DONE</b></td>
-         <td style="width:20%;"><b>TODO this week</b></td>
+         <td><b>Already DONE</b></td>
+         <td><b>TODO this week</b></td>
          <td><b>Details / Potential Issues</b></td>
          <td><b>Observations / Feedback</b></td>
 </tr>
@@ -158,7 +158,7 @@
 </tr>
 <tr>
          <td><ul></ul></td>
-         <td><b>Deliverable 1<b><ul>
+         <td><b>Deliverable 1</b><ul>
 <li>Extend the tool to accept prediction in GFF3 and FASTA format
 <li>Perform BLAST searching for each sequence type (gene/protein) from the Ruby application (use BioRuby's BLAST wrapper )
 <li>Setup BLAST databases
