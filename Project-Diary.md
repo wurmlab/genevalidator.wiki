@@ -46,7 +46,7 @@
          <th colspan="4" align = "left">
 <b>Project progress:</b>
 <ul>
-<li><b>Monday: ...</b>
+<li><b>Monday: </b>Download sequence via http get with NCBI E-utilities. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
 <li><b>Tuesday: ...</b>
 <li><b>Wednesday: ...</b>
 <li><b>Thursday: ...</b>
