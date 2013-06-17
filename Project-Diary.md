@@ -42,17 +42,17 @@
 </td>
 </tr>
 <tr></tr>
-<tr align = "left">
-         <th colspan="4" align = "left">
+<tr colspan="4" align = "left">
+
 Project progress:
 <ul>
-<li>Monday: Download sequence via http get with NCBI E-utilities. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
+<li>Monday: Download sequences via http get with NCBI E-utilities from the application. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
 <li>Tuesday: ...
 <li>Wednesday: ...
 <li>Thursday: ...
 <li>Friday: ...
 </ul>
-         </th>
+
 </tr>
 
 <tr>
