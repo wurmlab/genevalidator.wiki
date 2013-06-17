@@ -43,7 +43,7 @@
 </tr>
 <tr></tr>
 <tr colspan="4" align = "left">
-
+<td>
 Project progress:
 <ul>
 <li>Monday: Download sequences via http get with NCBI E-utilities from the application. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
@@ -52,7 +52,7 @@ Project progress:
 <li>Thursday: ...
 <li>Friday: ...
 </ul>
-
+</td>
 </tr>
 
 <tr>
