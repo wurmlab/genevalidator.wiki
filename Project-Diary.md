@@ -44,13 +44,13 @@
 <tr></tr>
 <tr align = "left">
 <td colspan="4" >
-Project progress:
+<b>Project progress:</b>
 <ul>
-<li>Monday: Download sequences via http get with NCBI E-utilities from the application. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
-<li>Tuesday: ...
-<li>Wednesday: ...
-<li>Thursday: ...
-<li>Friday: ...
+<li><b>Monday:</b> Download sequences via http get with NCBI E-utilities from the application. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
+<li><b>Tuesday: ...</b>
+<li><b>Wednesday: ...</b>
+<li><b>Thursday: ...</b>
+<li><b>Friday: ...</b>
 </ul>
 </td>
 </tr>
