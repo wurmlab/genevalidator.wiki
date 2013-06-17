@@ -13,7 +13,7 @@ Meanwhile, you can [clone](https://github.com/monicadragan/gene_prediction) the 
 
 ### Abstract
 
-The goal of the project is to validate predicted genes by computing a confidence score and suggesting possible errors / untrusted regions in the sequence. The results of the prediction validation will make evidence about how the sequencing curation may be done and can also be useful in improving / trying new approaches for gene prediction tools. The main target users of this tool are the Biologists who want to validate the data obtained in their own laboratories.
+The goal of the project is to validate predicted genes by computing a confidence score and suggesting possible errors / untrusted regions in the sequence. The results of the prediction validation will make evidence about how the sequencing curation may be done and can be useful in improving / trying new approaches for gene prediction tools. The main target users of this tool are the Biologists who want to validate the data obtained in their own laboratories.
 
 ### Background and Approach
 
