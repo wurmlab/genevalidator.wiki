@@ -13,7 +13,7 @@ Meanwhile, you can [clone](https://github.com/monicadragan/gene_prediction) the 
 
 ### Abstract
 
-The goal of the project is to validate predicted genes obtained by laboratory sequencing, by computing a confidence score and suggesting possible errors and untrusted regions in the sequence. The results of the prediction validation will make evidence about how the sequencing curation may be done and can also be useful in improving / trying new approaches for gene prediction tools.
+The goal of the project is to validate predicted genes by computing a confidence score and suggesting possible errors / untrusted regions in the sequence. The results of the prediction validation will make evidence about how the sequencing curation may be done and can also be useful in improving / trying new approaches for gene prediction tools. The main target users of this tool are the Biologists who want to validate the data obtained in their own laboratories.
 
 ### Background and Approach
 
@@ -24,7 +24,7 @@ The application takes as input a collection of mRNA / protein predictions (calle
 * the occurrence of gaps or extra sections in the predicted sequence, according to the reference sequence set.
 * some of the conserved regions among the reference sequence are absent in the predicted sequence.
 
-The main target users of this tool are the Biologists that want to validate the data obtained in their own laboratories. The application will be be easily installable as a RubyGem.
+The main target users of this tool are the Biologists who want to validate the data obtained in their own laboratories. The application will be be easily installable as a RubyGem.
 
 _More details can be found in the project's [proposal](http://www.google-melange.com/gsoc/proposal/review/google/gsoc2013/mdragan/11001)._
 
