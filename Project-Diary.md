@@ -42,8 +42,8 @@
 </td>
 </tr>
 <tr></tr>
-<tr colspan="4" align = "left">
-<td>
+<tr align = "left">
+<td colspan="4" >
 Project progress:
 <ul>
 <li>Monday: Download sequences via http get with NCBI E-utilities from the application. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
