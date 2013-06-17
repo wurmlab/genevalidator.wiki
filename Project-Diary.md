@@ -47,10 +47,10 @@
 Project progress:
 <ul>
 <li>Monday: Download sequence via http get with NCBI E-utilities. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
-<li><b>Tuesday: ...</b>
-<li><b>Wednesday: ...</b>
-<li><b>Thursday: ...</b>
-<li><b>Friday: ...</b>
+<li>Tuesday: ...
+<li>Wednesday: ...
+<li>Thursday: ...
+<li>Friday: ...
 </ul>
          </th>
 </tr>
