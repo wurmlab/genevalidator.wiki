@@ -47,7 +47,7 @@
 <b>Project progress:</b>
 <ul>
 <li><b>Monday:</b> Download sequences via http get with NCBI E-utilities from the application. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
-<li><b>Tuesday: ...</b>
+<li><b>Tuesday:</b> Parsed blast xml output and populated the data structures. Mapped the predicted gene to the reference genes (start end hit offset); this info is also available in the xml (Hsp_hit-from/to tags) but I wanted to verify. Integrated the clusterization with the data type used for sequences. For the moment I skip the blasting step because it takes too long for the testing part (I use blast xml output file as input). But the blasting part works, too. <b>Left to do:</b> get info about the predicted sequence (not sure how to do this in case I skip blast - but it's not a big problem) and I would like to see a visual representation of the predicted gene mapping to the reference genes.
 <li><b>Wednesday: ...</b>
 <li><b>Thursday: ...</b>
 <li><b>Friday: ...</b>
