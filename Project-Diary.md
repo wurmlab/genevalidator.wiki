@@ -49,7 +49,22 @@
 <li><b>Monday:</b> Download sequences via http get with NCBI E-utilities from the application. Created structures for sequences. Split code into multiple source files. Installed bio-blastxmlparser.
 <li><b>Tuesday:</b> Parsed blast xml output and populated the data structures. Mapped the predicted gene to the reference genes (start end hit offset); this info is also available in the xml (Hsp_hit-from/to tags) but I wanted to verify. Integrated the clusterization with the data type used for sequences. For the moment I skip the blasting step because it takes too long for the testing part (I use blast xml output file as input). But the blasting part works, too. <b>Left to do:</b> get info about the predicted sequence (not sure how to do this in case I skip blast - but it's not a big problem) and I would like to see a visual representation of the predicted gene mapping to the reference genes.
 <li><b>Wednesday:</b> Displayed from blast the histogram of the length distribution. Left todo: compute a p-value for the clusterization, change from blastp to blastx, make a test data-set with outputs calculated by hand.
-<li><b>Thursday: ...</b>
+<li><b>Thursday:</b>
+Here it is what I worked on today:
+0* changed blastn to blastx
+1* prepared the test dataset, in test_dataset folder. It contains mRNA and proteins from 2 species of ants (from Yannick) and cow (which is very common in trusted databases - I will have a lot out output from blast here). I selected small, medium and long length sequences, and different quality predictions (for Solenopsis invicta the quality was specified in the FASTA header)
+A list is here:
+https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/test_dataset.txt
+2* verified the hierarchical clustering algorithm and it works as I wanted it to work. The cluster merging stops when one of the clusters has more than 50% from the data.
+3* plotted the histogram (each cluster has different colour). The reference cluster is in red. The predicted length is displayed by a black line. You have to install rinruby gem to make the script work. The plot will appear in a different window.
+$ ruby prediction.rb -t mrna -skip_blast test_dataset/output_cow_prot1.xml
+
+Sone plots here:
+https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_prot1.xml.png <- negative
+https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_prot2.xml.png <- negative
+https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_prot3.xml.png <- negative
+https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_prot8.xml.png <- low quality prediction, but positive result
+https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_cow_prot1.xml.png <- positive
 <li><b>Friday: ...</b>
 </ul>
 </td>
