@@ -65,7 +65,7 @@ https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/pl
 https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_prot3.xml.png <- negative<br>
 https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_prot8.xml.png <- low quality prediction, but positive result<br>
 https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_cow_prot1.xml.png <- positive<br>
-<li><b>Friday: ...</b>
+<li><b>Friday: documentation on p-value, t-test, and so on. modified the application to take multiple sequences from a single fasta file. Not sure how to properly compute a confidence percentage yet. Blog of the project.</b>
 </ul>
 </td>
 </tr>
@@ -74,20 +74,38 @@ https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/pl
          <th colspan="4">Week 2: 24-28 June</th>
 </tr>
 <tr>
-         <td><ul></ul></td>
+         <td><ul>
+<li>Hierarchical clusterization for blasted sequences
+<li>Histogram of the length distribution
+
+</ul></td>
          <td>
 <b>VALIDATION 1:</b> Length validation
 <ul>
-<li> Test the length validation on the input dataset
+<li> Add some plant sequences in the dataset
+<li> Decide on a proper way to calculate a confidence percentage for the predicted length
 <li> Try Anurag's suggestion: clustering by start end end alignment offsets
 <li> Provide relevant YAML output
+<li> Error treatement (partially done)
 <li> Try & Test & Write Documentation
 
 </ul></td>
-         <td><ul></ul></td>
+         <td>Most of the sequences tested have the length far from the most dense cluster. Are they really not to be trusted?</td>
          <td><ul></ul></td>
 </tr>
-
+<tr></tr>
+<tr align = "left">
+<td colspan="4" >
+<b>Project progress:</b>
+<ul>
+<li><b>Monday: ...</b>
+<li><b>Tuesday: ...</b>
+<li><b>Wednesday: ...</b>
+<li><b>Thursday: ...</b>
+<li><b>Friday: ...</b>
+</ul>
+</td>
+</tr>
 <tr>
          <th colspan="4">Week 3: 1-5 July</th>
 </tr>
