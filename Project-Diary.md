@@ -65,7 +65,7 @@ https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/pl
 https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_prot3.xml.png <- negative<br>
 https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_prot8.xml.png <- low quality prediction, but positive result<br>
 https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/plot/output_cow_prot1.xml.png <- positive<br>
-<li><b>Friday: documentation on p-value, t-test, and so on. modified the application to take multiple sequences from a single fasta file. Not sure how to properly compute a confidence percentage yet. Blog of the project.</b>
+<li><b>Friday: </b> documentation on p-value (excellent tutorial: http://labstats.net/articles/pvalue.html), t-test, and so on. modified the application to take multiple sequences from a single fasta file. Not sure how to properly compute a confidence percentage yet. Blog of the project.
 </ul>
 </td>
 </tr>
