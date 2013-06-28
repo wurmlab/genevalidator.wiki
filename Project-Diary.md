@@ -125,7 +125,7 @@ hits = hits[1:length(hits)-1]<br>
 t.test(hits - queryLength)$p.value<br>
 
 <li><b>Thursday, Friday: </b>
-code refactoring, split the blast class, added class for single query, efficient memory use when blasting fasta files (by file seek), error handling. Left to do: YAML, generated file names.
+code refactoring, split the blast class, added class for single query, efficient memory use when blasting fasta files (by file seek), error handling. Left to do: YAML, generated file names, update readme, add query subrange functionality - it really helps me for testing.
 </ul>
 </td>
 </tr>
