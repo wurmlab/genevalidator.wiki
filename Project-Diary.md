@@ -98,11 +98,34 @@ https://github.com/monicadragan/gene_prediction/blob/development/test_dataset/pl
 <td colspan="4" >
 <b>Project progress:</b>
 <ul>
-<li><b>Monday: ...</b>
-<li><b>Tuesday: ...</b>
-<li><b>Wednesday: ...</b>
-<li><b>Thursday: ...</b>
-<li><b>Friday: ...</b>
+<li><b>Monday, Tuesday:</b> <br>
+** plotted the position of the hit region in the original reference gene (there are some tags in the xml with the start and end hit offsets). A corresponding file is generated, along with the histogram. You can see the plots for Solenopsis invicta here [2]. Maybe we will use this further, but I was just curious where the prediction matches the reference.<br><br>
+** computed the "silhouette score" of a length, according to [1], chapter 3.2.1. As written in the article: the silhouette measures how well
+matched an object is to the other objects in its own cluster versus how well matched it would be if it were moved to other cluster. The values of the silhouette score are between 1 and -1; 1=fits the cluster very well and -1 the contrary.
+** formatted the output of the console (with printf, I did not use logging or YAML)
+
+<li><b>Wednesday: </b>
+**configured R for preprocessCore library <br>
+**tried the non-parametric t-test in R:<br>
+#normalization<br>
+# I put my distribution intr o column matrix<br>
+# I add the queryLength to the distribution to get its normalized value<br>
+x = matrix(c(raw_hits), ncol=1)<br>
+# genetate a target distribution my data will be normalized to<br>
+# the standard deviation of the targer distribution is the same with the sd of my data <br>
+target = rnorm(1000, m=cluster_mean, sd=sd(raw_hits))
+#normalization<br>
+library(preprocessCore)<br>
+hits = normalize.quantiles.use.target(x,target,copy=TRUE)<br>
+#get the normalized queryLength<br>
+queryLength = tail(hits, n=1)[1]<br>
+# remove the queryLength form the distribution<br>
+hits = hits[1:length(hits)-1]<br>
+#get the p-value after the t-test<br>
+t.test(hits - queryLength)$p.value<br>
+
+<li><b>Thursday, Friday: </b>
+code refactoring, split the blast class, added class for single query, efficient memory use when blasting fasta files (by file seek), error handling. Left to do: YAML, generated file names.
 </ul>
 </td>
 </tr>
