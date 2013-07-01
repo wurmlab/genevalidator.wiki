@@ -135,9 +135,7 @@ code refactoring, split the blast class, added class for single query, efficient
 <tr>
          <td><ul></ul></td>
          <td><ul>
-<li>Start with multiple alignment (ClustalW or Mafft linsi)
-<li>Compare MA algorithms on the dataset
-<li>Try & Test & Write Documentation
+<li>Checking if there is evidence that the predicted gene actually represents a merge of two different genes. Find test examples for this.
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
