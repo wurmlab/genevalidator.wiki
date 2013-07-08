@@ -155,15 +155,18 @@ Would like to do: provide additional info in a YAML file, display line number wh
          <th colspan="4">Week 4: 8-12 July</th>
 </tr>
 <tr>
-         <td><ul></ul></td>
+         <td><ul><li>gene merge validation (with a little bug)
+<li> reading frame validation
+<li> output table in the console
+</ul></td>
          <td><ul>
 
 INITIALLY WAS:
 <li>Continue with multiple alignment
 <li>Build the PSWM/HMM statistical model
-<li>Try & Test & Write Documentation
-BUT:<br>
-<li> finish stuff from the previous week and deliver the first usable application. Make artificial tests. See what the others think. In we have time we start thinking about extra sequences / gaps.
+<li>Try & Test & Write Documentation<br>
+BUT WE WILL:<br>
+finish stuff from the previous week and deliver the first usable application. Make artificial tests. See what the others think. In we have time we start thinking about extra sequences / gaps.
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
