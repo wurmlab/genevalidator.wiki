@@ -138,7 +138,7 @@ code refactoring, split the blast class, added class for single query, efficient
 <li>Checking if there is evidence that the predicted gene actually represents a merge of two different genes. Find test examples for this.
 </ul></td>
          <td><ul></ul></td>
-         <td><ul></ul></td>
+         <td><ul>ljhuivfgikasn</ul></td>
 </tr>
 
 <tr>
