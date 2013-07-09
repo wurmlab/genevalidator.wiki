@@ -147,7 +147,7 @@ code refactoring, split the blast class, added class for single query, efficient
 <b>Project progress:</b>
 Things done: Frame reading validation, merge gene validation, data-sets for testing merge gene validation for the cases: gene merge ->-> and -><-, gene duplication, reading frame inconsistency (this was not easy stuff...). Also code re-factorization according to code reviews from the guys from SciRuby community (thanks to Pjotr)<br>
 Left to do: correct the merge gene validation (consider all the hsps), add a new simple length validation (apart from the one with the most dense interval), make artificial tests, replace the headers from the fastas with relevant info (i.e what output should I expect), replace headers of the table columns so that they do not contain spaces.
-Would like to do: provide additional info in a YAML file, display line number where the exception occured in the error handler.
+Would like to do: provide additional info in a YAML file, display line number where the exception ocured in the error handler, check type, check if the user uses --skip_blast parameter correctly.
 
 </tr>
 
