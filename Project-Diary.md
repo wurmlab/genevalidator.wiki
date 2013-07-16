@@ -176,11 +176,19 @@ finish stuff from the previous week and deliver the first usable application. Ma
          <th colspan="4">Week 5: 15-19 July</th>
 </tr>
 <tr>
-         <td><ul></ul></td>
          <td><ul>
-<li><b>VALIDATION 2</b>: gaps detection in the predicted sequences
-<li>Provide relevant output score for the prediction
-<li>Provide YAML output
+Five validations ready:
+<li> Length validation (clustering & ranking)
+<li> Gene merge validation
+<li> Reading frame validation
+<li> Duplication validation
+</ul>
+Also console along with html and yaml outputs are available and setable through cmd arguments. + unit tests for some cluterization functionalities.</td>
+         <td><ul>
+<li>Tuesday: label tests and make automatic testing
+<li> Wednesday: test and label queries from 2 releases of honey bee. Remove identical hits (avoid circular validation)
+<li> Thursday: start creating the biogem
+<li> Friday & Weekend: finish unit testing & code refactory OR start with multiple alignment of the hits (HMM possibly).
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
