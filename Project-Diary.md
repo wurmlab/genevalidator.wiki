@@ -191,7 +191,12 @@ Also console along with html and yaml outputs are available and setable through 
 <li> Friday & Weekend: finish unit testing & code refactory OR start with multiple alignment of the hits (HMM possibly).
 </ul></td>
          <td><ul>Circular validation occures because some of the predictions we use are part of public databases, even without being curated. An idea is to limit the search to uniprot and swissprot databases (currently using nr - nonredundant - database)</ul></td>
-         <td><ul></ul></td>
+         <td><ul>
+Comparative analysis between releases:<br>
+<li> [Argentin ant](http://hymenopteragenome.org/drupal/sites/hymenopteragenome.org.linepithema/files/data/)
+<li> [Honey Bee](http://hymenopteragenome.org/beebase/?q=download_sequences)
+ 
+</ul></td>
 </tr>
 
 <tr>
