@@ -193,8 +193,9 @@ Also console along with html and yaml outputs are available and setable through 
          <td><ul>Circular validation occures because some of the predictions we use are part of public databases, even without being curated. An idea is to limit the search to uniprot and swissprot databases (currently using nr - nonredundant - database)</ul></td>
          <td><ul>
 Comparative analysis between releases:<br>
-<li> [Argentin ant](http://hymenopteragenome.org/drupal/sites/hymenopteragenome.org.linepithema/files/data/)
-<li> [Honey Bee](http://hymenopteragenome.org/beebase/?q=download_sequences)
+<li>
+<a href = "http://hymenopteragenome.org/drupal/sites/hymenopteragenome.org.linepithema/files/data/"> Argentine ant </a>
+<li> <a href = "http://hymenopteragenome.org/beebase/?q=download_sequences"> Honey Bee </a> 
  
 </ul></td>
 </tr>
