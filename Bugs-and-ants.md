@@ -10,3 +10,4 @@ Some bugs and TODOs:
 * test old versions of honey bee
 * perfect matched hits may be removed from the statistics
 * blast agains swissprot & uniprot (at the moment I use nr)
+* blastx: correct length validation (divide length by 3) and duplications
