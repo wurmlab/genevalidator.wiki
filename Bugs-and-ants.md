@@ -17,3 +17,5 @@ Some bugs and TODOs:
 * If I don't remove the ':'s from the short description this will lead to a misunderstanding the yaml file. Maybe remove the char before writing it to the yaml but attention when comparing the descriptions for automatic testing
 * Duplication for mrna type: I divide all the corresponding lengths by 3. I do not take into consideration the reading frame. This means an error of +- 1 nucleotide coverage, which means nothing. But check this once more.
 * The header of the file is printed out in the initialize of the blast Class. Move this in blastQuery Class. The same with the start of the html file.
+* When you don't skip blast there's no need to call get_seq_by_accession. You can get the raw sequence from the fasta.
+* When blast could't find any hit, don't exit, do the orf test
