@@ -24,4 +24,5 @@ Some bugs and TODOs:
 * add orf in the yaml output
 * <strike>change readme.md on github</strike>
 * QueryError debined in blast.rb and blastQuery.rb
+* duplicate code in QueryError rescue
 * generate automati documentation from RDoc
