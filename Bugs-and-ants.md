@@ -28,3 +28,4 @@ Some bugs and TODOs:
 * generate automatic documentation from RDoc
 * remove commented code
 * add automatic testing for each git commit
+* call tests via ruby gem
