@@ -7,7 +7,7 @@ Some bugs and TODOs:
 * <strike>2d clusterization not used</strike> The corresponding call was commented
 * one old bug in brasy 15th query
 * label test -> automated testing
-* <strike>test old versions of honey bee</strike> Done, but waiting a curated gene list from Monica Munoz-Torres
+* <strike>test old versions of honey bee</strike> Done, but waiting for a curated gene list from Monica Munoz-Torres
 * perfect matched hits may be removed from the statistics
 * blast agains swissprot & uniprot (at the moment I use nr)
 * <strike>blastx: correct length validation (divide length by 3) and duplications</strike> DONE
