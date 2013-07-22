@@ -19,3 +19,4 @@ Some bugs and TODOs:
 * The header of the file is printed out in the initialize of the blast Class. Move this in blastQuery Class. The same with the start of the html file.
 * When you don't skip blast there's no need to call get_seq_by_accession. You can get the raw sequence from the fasta.
 * When blast could't find any hit, don't exit, do the orf test
+* duplicate code , orf function, blastQuery.rb
