@@ -22,3 +22,4 @@ Some bugs and TODOs:
 * duplicate code , orf function, blastQuery.rb
 * hardcoded: stops[occ + 1 + 3] = codon in blastqQuery, orf function
 * add orf in the yaml output
+* change readme.md on github
