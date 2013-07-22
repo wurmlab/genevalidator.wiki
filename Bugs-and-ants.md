@@ -21,3 +21,4 @@ Some bugs and TODOs:
 * When blast could't find any hit, don't exit, do the orf test
 * duplicate code , orf function, blastQuery.rb
 * hardcoded: stops[occ + 1 + 3] = codon in blastqQuery, orf function
+* add orf in the yaml output
