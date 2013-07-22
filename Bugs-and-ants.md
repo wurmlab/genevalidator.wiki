@@ -27,3 +27,4 @@ Some bugs and TODOs:
 * duplicate code in QueryError rescue
 * generate automatic documentation from RDoc
 * remove commented code
+* add automatic testing for each git commit
