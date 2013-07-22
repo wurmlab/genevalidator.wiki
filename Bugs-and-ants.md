@@ -29,3 +29,4 @@ Some bugs and TODOs:
 * remove commented code
 * add automatic testing for each git commit
 * call tests via ruby gem
+* test orf with ncbi orf finder
