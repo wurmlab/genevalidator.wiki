@@ -18,7 +18,7 @@ Some bugs and TODOs:
 * Duplication for mrna type: I divide all the corresponding lengths by 3. I do not take into consideration the reading frame. This means an error of +- 1 nucleotide coverage, which means nothing. But check this once more.
 * The header of the file is printed out in the initialize of the blast Class. Move this in blastQuery Class. The same with the start of the html file.
 * When you don't skip blast there's no need to call get_seq_by_accession. You can get the raw sequence from the fasta.
-* When blast could't find any hit, don't exit, do the orf test
+* When blast could't find any hit, don't exit, do the orf test (try on /argentine_2010_oct_v1.1/ query 60)
 * duplicate code , orf function, blastQuery.rb
 * hardcoded: stops[occ + 1 + 3] = codon in blastqQuery, orf function
 * add orf in the yaml output
