@@ -30,3 +30,5 @@ Some bugs and TODOs:
 * add automatic testing for each git commit - pre-commit hook
 * call tests via ruby gem
 * test orf with ncbi orf finder
+* add function parameter for choosing among codon translation tables
+* start codon should be ATG
