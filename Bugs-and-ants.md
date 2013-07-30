@@ -5,8 +5,8 @@ Some bugs and TODOs:
 * profiling (find the most time consuming code parts and optimize them)
 * code re-factoring: to_i when unnecessary, hardcoded thresholds, wilcox warnings appear in the console, filenames, duplicated code in blastQuery, namings (objects/lengths)
 * <strike>2d clusterization not used</strike> The corresponding call was commented
-* one old bug in brasy 15th query
-* label test -> automated testing
+* <strike>one old bug in brasy 15th query</strike>
+* <strike>label test -> automated testing</strike>
 * <strike>test old versions of honey bee</strike> Done, but waiting for a curated gene list from Monica Munoz-Torres
 * perfect matched hits may be removed from the statistics
 * blast agains swissprot & uniprot (at the moment I use nr)
@@ -18,7 +18,7 @@ Some bugs and TODOs:
 * Duplication for mrna type: I divide all the corresponding lengths by 3. I do not take into consideration the reading frame. This means an error of +- 1 nucleotide coverage, which means nothing. But check this once more.
 * The header of the file is printed out in the initialize of the blast Class. Move this in blastQuery Class. The same with the start of the html file.
 * <strike>When you don't skip blast there's no need to call get_seq_by_accession. You can get the raw sequence from the fasta.</strike> DONE
-* When blast could't find any hit, don't exit, do the orf test (try on /argentine_2010_oct_v1.1/ query 60)
+* <strike>When blast could't find any hit, don't exit, do the orf test (try on /argentine_2010_oct_v1.1/ query 60)</strike>
 * duplicate code , orf function, blastQuery.rb
 * hardcoded: stops[occ + 1 + 3] = codon in blastqQuery, orf function
 * add orf in the yaml output
@@ -27,6 +27,6 @@ Some bugs and TODOs:
 * duplicate code in QueryError rescue
 * generate automatic documentation from RDoc
 * remove commented code
-* add automatic testing for each git commit
+* add automatic testing for each git commit - pre-commit hook
 * call tests via ruby gem
 * test orf with ncbi orf finder
