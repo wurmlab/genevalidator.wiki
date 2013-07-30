@@ -32,3 +32,4 @@ Some bugs and TODOs:
 * test orf with ncbi orf finder
 * add function parameter for choosing among codon translation tables
 * start codon should be ATG
+* Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html)
