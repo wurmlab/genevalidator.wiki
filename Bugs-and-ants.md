@@ -31,5 +31,6 @@ Some bugs and TODOs:
 * call tests via ruby gem
 * test orf with ncbi orf finder
 * add function parameter for choosing among codon translation tables
-* start codon should be ATG
+* ORF: start codon should be ATG
+* check the main ORF:the 5 cases (see hangout from 30/07/2013)
 * Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html)
