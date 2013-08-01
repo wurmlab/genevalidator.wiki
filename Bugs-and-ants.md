@@ -34,5 +34,5 @@ Some bugs and TODOs:
 * ORF: start codon should be ATG
 * check the main ORF:the 5 cases (see hangout from 30/07/2013)
 * Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html)
-* improve UX for the html output ()
+* improve UX for the html output
 * Start codon being ATG is an additional validation
