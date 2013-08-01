@@ -3,7 +3,7 @@ Some bugs and TODOs:
 * <strike>type argument is not used when you skip blast</strike> NOT TRUE. It is really useful because all the lengths are in number of nuclotides for mrna type! 
 * replace RinRuby with smth more performant
 * profiling (find the most time consuming code parts and optimize them)
-* code re-factoring: to_i when unnecessary, hardcoded thresholds, wilcox warnings appear in the console, filenames, duplicated code in blastQuery, namings (objects/lengths)
+* code re-factoring: <strike>to_i when unnecessary</strike>, hardcoded thresholds, wilcox warnings appear in the console, filenames, duplicated code in blastQuery, namings (objects/lengths)
 * <strike>2d clusterization not used</strike> The corresponding call was commented
 * <strike>one old bug in brasy 15th query</strike>
 * <strike>label test -> automated testing</strike>
