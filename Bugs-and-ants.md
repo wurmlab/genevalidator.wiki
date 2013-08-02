@@ -35,3 +35,4 @@ Some bugs and TODOs:
 * check the main ORF:the 5 cases (see hangout from 30/07/2013)
 * Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html)
 * improve UX for the html output: some ideas: alt text for validation titles in the table header, click on each validation and show the corresponding plots, CSS, ability to resort by clicking the column titles, overall evaluation, '!' & 'x' icon according to the overall evaluation.
+* xml_length is in fact the length of the protein sequence (variable name is not properly chosen)
