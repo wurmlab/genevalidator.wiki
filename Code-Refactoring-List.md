@@ -32,4 +32,4 @@ Output:<br>
 HTMLOutput.new(report)<br>
 ConsoleOutput.new(report)<br>
 GraphOutput.new(report)<br>
-* Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html)
+* Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html) or Ruby ERB
