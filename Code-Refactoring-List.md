@@ -11,6 +11,9 @@ shoulda/minitest?
 (https://github.com/yeban/sequenceserver/blob/master/.gitignore)
 * https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/validation.rb#L43<br>
 `begin` can be omitted.
+* https://github.com/monicadragan/gene_prediction/blob/rubygem/test/test_clusterization_2d.rb#L15<br>
+-><br>
+hash2 = Hash[vec2.group_by(&:x).map { |k, vs| [k, vs.length] }]
 * P: With regards to Validation, ValidationOutput and their corresponding
 subclasses, my strategy would be something like:<br>
 <br>
