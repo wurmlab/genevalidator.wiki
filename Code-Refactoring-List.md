@@ -11,7 +11,7 @@ shoulda/minitest?
 (https://github.com/yeban/sequenceserver/blob/master/.gitignore)
 * https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/validation.rb#L43<br>
 `begin` can be omitted.
-* With regards to Validation, ValidationOutput and their corresponding
+* P: With regards to Validation, ValidationOutput and their corresponding
 subclasses, my strategy would be something like:<br>
 <br>
 class FooBarValidation<br>
@@ -29,3 +29,4 @@ Output:<br>
 HTMLOutput.new(report)<br>
 ConsoleOutput.new(report)<br>
 GraphOutput.new(report)<br>
+* Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html)
