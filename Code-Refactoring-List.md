@@ -22,8 +22,8 @@ class FooBarValidation<br>
 end<br>
 <br>
 Behavior being:<br>
-1. be able to run a validation given certain params (`run` method)<br>
-2. return a Struct like object as their report<br>
+- be able to run a validation given certain params (`run` method)<br>
+- return a Struct like object as their report<br>
 <br>
 Output:<br>
 HTMLOutput.new(report)<br>
