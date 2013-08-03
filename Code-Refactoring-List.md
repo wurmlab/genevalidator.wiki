@@ -1,7 +1,31 @@
-* use Struct for Pair/Sequece/Hsp classes
-https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/clusterization.rb
-->
-Pair = Struct.new(:x, :y) do
-  # everything from def -(p) here
-end
-*
+* use Struct for Pair/Sequece/Hsp classes<br>
+https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/clusterization.rb<br>
+-><br>
+Pair = Struct.new(:x, :y) do<rb>
+  # everything from def -(p) here<br>
+end<br>
+* P: Would you agree to change: rspec -> minitest/spec and
+shoulda/minitest?
+* https://github.com/monicadragan/gene_prediction/blob/rubygem/test/test_validation_open_reading_frame.rb~
+<br>~ goes into .gitignore<br>
+(https://github.com/yeban/sequenceserver/blob/master/.gitignore)
+* https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/validation.rb#L43<br>
+`begin` can be omitted.
+* With regards to Validation, ValidationOutput and their corresponding
+subclasses, my strategy would be something like:<br>
+<br>
+class FooBarValidation<br>
+  Report = Struct.new(...)<br>
+  def initialize; end<br>
+  # validation_test method.  returns Report<br>
+  def run; end<br>
+end<br>
+<br>
+Behavior being:<br>
+1. be able to run a validation given certain params (`run` method)<br>
+2. return a Struct like object as their report<br>
+<br>
+Output:<br>
+HTMLOutput.new(report)<br>
+ConsoleOutput.new(report)<br>
+GraphOutput.new(report)<br>
