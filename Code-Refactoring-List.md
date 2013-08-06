@@ -4,8 +4,8 @@ https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/c
 Pair = Struct.new(:x, :y) do<rb>
   # everything from def -(p) here<br>
 end<br>
-* P: Would you agree to change: rspec -> minitest/spec and
-shoulda/minitest?
+* <strike> A: Would you agree to change: rspec -> minitest/spec and
+shoulda/minitest? </strike> DONE
 * https://github.com/monicadragan/gene_prediction/blob/rubygem/test/test_validation_open_reading_frame.rb~
 <br>~ goes into .gitignore<br>
 (https://github.com/yeban/sequenceserver/blob/master/.gitignore)
@@ -14,7 +14,7 @@ shoulda/minitest?
 * https://github.com/monicadragan/gene_prediction/blob/rubygem/test/test_clusterization_2d.rb#L15<br>
 -><br>
 hash2 = Hash[vec2.group_by(&:x).map { |k, vs| [k, vs.length] }]
-* P: With regards to Validation, ValidationOutput and their corresponding
+* A: With regards to Validation, ValidationOutput and their corresponding
 subclasses, my strategy would be something like:<br>
 <br>
 class FooBarValidation<br>
