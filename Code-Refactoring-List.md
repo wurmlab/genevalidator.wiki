@@ -9,8 +9,8 @@ shoulda/minitest?
 * https://github.com/monicadragan/gene_prediction/blob/rubygem/test/test_validation_open_reading_frame.rb~
 <br>~ goes into .gitignore<br>
 (https://github.com/yeban/sequenceserver/blob/master/.gitignore)
-* https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/validation.rb#L43<br>
-`begin` can be omitted.
+* <strike>https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/validation.rb#L43<br>
+`begin` can be omitted.</strike> In fact not because there's a begin rescue block in there.
 * https://github.com/monicadragan/gene_prediction/blob/rubygem/test/test_clusterization_2d.rb#L15<br>
 -><br>
 hash2 = Hash[vec2.group_by(&:x).map { |k, vs| [k, vs.length] }]
