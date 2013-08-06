@@ -1,9 +1,9 @@
-* use Struct for Pair/Sequece/Hsp classes<br>
+* <strike>use Struct for Pair/Sequece/Hsp classes<br>
 https://github.com/monicadragan/gene_prediction/blob/rubygem/lib/genevalidator/clusterization.rb<br>
 -><br>
 Pair = Struct.new(:x, :y) do<rb>
   # everything from def -(p) here<br>
-end<br>
+end</strike><br>
 * <strike> A: Would you agree to change: rspec -> minitest/spec and
 shoulda/minitest? </strike> DONE
 * <strike> https://github.com/monicadragan/gene_prediction/blob/rubygem/test/test_validation_open_reading_frame.rb~
@@ -33,3 +33,6 @@ HTMLOutput.new(report)<br>
 ConsoleOutput.new(report)<br>
 GraphOutput.new(report)<br>
 * Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html) or Ruby ERB
+* A: I would also `FooValidation.run(prediction, hits)` instead of
+`FooValidation.run(hits, prediction)`.  The former reads as "validate
+prediction against these hits".
