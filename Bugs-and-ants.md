@@ -33,5 +33,6 @@ Some bugs and TODOs:
 * ORF: start codon should be ATG- this is an additional validation
 * add function parameter for choosing among codon translation tables
 * check the main ORF:the 5 cases (see hangout from 30/07/2013)
+* make a new validation as a wrapper over emboss orf finding tool
 * improve UX for the html output: some ideas: <strike>alt text for validation titles in the table header</strike>, click on each validation and show the corresponding plots, CSS, <strike>ability to resort by clicking the column titles, overall evaluation, '!' & 'x' icon according to the overall evaluation</strike>.
 * xml_length is in fact the length of the protein sequence (variable name is not properly chosen)
