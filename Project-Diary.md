@@ -213,11 +213,16 @@ Comparative analysis between releases:<br>
 <tr>
          <td><ul></ul></td>
          <td><ul>
-<li><b>VALIDATION 2</b>: extra regions detection in the predicted sequences
-<li>Provide relevant output score for the prediction
-<li>Provide YAML output
-<li>Try & Test & Write Documentation
 <li><b>Prepare the midterm report</b>
+What have been done:<br>
+<li> finalized ORF validation (works similar to the ncbi orf validation [1])
+<li> improved html output<br>
+http://swarm.cs.pub.ro/~mdragan/gsoc2013/solenopsis_length_test/html/
+<li> added unit tests ($ rake test)
+<li> added statistic tests (test_output directory) - count positive/ false positive, false negative results
+<br>$ rake output FILE="data/solenopsis_length_test/prot_Solenopsis_invicta" TYPE="protein"
+<li> generated documentation
+<li> code refactoring
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
@@ -228,11 +233,15 @@ Comparative analysis between releases:<br>
          <th colspan="4">Week 8: 5-9 August</th>
 </tr>
 <tr>
-         <td><ul></ul></td>
+         <td>Things already done:
+<ul><li>+ ORF validation (works similar to the ncbi orf validation)  
+<li>basic ruby gem with unit tests, statistics, documentation
+<li>console, html, yaml output
+</ul></td>
          <td><ul>
-<li><b>VALIDATION 3</b>: Find critical regions in the predicted gene (by alignment to the statistical model)
-<li>Provide YAML output
-<li>Try & Test & Write Documentation
+<li> fix the remaining issues:<br>
+https://github.com/monicadragan/gene_prediction/wiki/Bugs-and-ants
+<li> start with multiple alignment in order to be able to add new validation tests: highlight the extra regions/gaps in the prediction & check if the conserved regions
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
