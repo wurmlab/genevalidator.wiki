@@ -14,7 +14,7 @@ shoulda/minitest? </strike> DONE
 * <strike>https://github.com/monicadragan/gene_prediction/blob/rubygem/test/test_clusterization_2d.rb#L15<br>
 -><br>
 hash2 = Hash[vec2.group_by(&:x).map { |k, vs| [k, vs.length] }]</strike> In fact it was correct because I group by the whole structure (not only the x attribute)
-* A: With regards to Validation, ValidationOutput and their corresponding
+* <strike>A: With regards to Validation, ValidationOutput and their corresponding
 subclasses, my strategy would be something like:<br>
 <br>
 class FooBarValidation<br>
@@ -31,8 +31,10 @@ Behavior being:<br>
 Output:<br>
 HTMLOutput.new(report)<br>
 ConsoleOutput.new(report)<br>
-GraphOutput.new(report)<br>
-* Y: write nicer code for html output (see maybe http://nokogiri.org/Nokogiri/HTML/Builder.html) or Ruby ERB
-* A: I would also `FooValidation.run(prediction, hits)` instead of
+GraphOutput.new(report)<br></strike>
+* Y: write nicer code for html output with Twitter Bootstrap and write the html in code with Ruby ERB.
+* CSS folder
+* <strike>A: I would also `FooValidation.run(prediction, hits)` instead of
 `FooValidation.run(hits, prediction)`.  The former reads as "validate
-prediction against these hits".
+prediction against these hits".</strike>
+* generate documentation with another template
