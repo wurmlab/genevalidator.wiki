@@ -3,7 +3,7 @@ Some bugs and TODOs:
 * <strike>type argument is not used when you skip blast</strike> NOT TRUE. It is really useful because all the lengths are in number of nuclotides for mrna type! 
 * replace RinRuby with smth more performant
 * profiling (find the most time consuming code parts and optimize them)
-* code re-factoring: <strike>to_i when unnecessary</strike>, hardcoded thresholds, wilcox warnings appear in the console, filenames, <strike>duplicated code in blastQuery, namings (objects/lengths)</strike>
+* code re-factoring: <strike>to_i when unnecessary</strike>, hardcoded thresholds, wilcox warnings appear in the console, <strike>filenames</strike>, <strike>duplicated code in blastQuery, namings (objects/lengths)</strike>
 * <strike>2d clusterization not used</strike> The corresponding call was commented
 * <strike>one old bug in brasy 15th query</strike>
 * <strike>label test -> automated testing</strike>
@@ -20,7 +20,7 @@ Some bugs and TODOs:
 * <strike>When you don't skip blast there's no need to call get_seq_by_accession. You can get the raw sequence from the fasta.</strike> DONE
 * <strike>When blast could't find any hit, don't exit, do the orf test (try on /argentine_2010_oct_v1.1/ query 60)</strike>
 * <strike>duplicate code , orf function, blastQuery.rb</strike>
-* hardcoded: stops[occ + 1 + 3] = codon in blastqQuery, orf function
+* <strike>hardcoded: stops[occ + 1 + 3] = codon in blastqQuery, orf function</strike>
 * <strike>add orf in the yaml output</strike>
 * <strike>change readme.md on github</strike> DONE
 * <strike>QueryError defined both in blast.rb and blastQuery.rb</strike>
@@ -30,7 +30,7 @@ Some bugs and TODOs:
 * <strike>add automatic testing for each git commit - pre-commit hook - not sure it's necessary as long as initial tests are ran when installing the gem</strike> Tests are run when installing the gem
 * <strike> call tests via ruby gem </strike>
 * <strike>test orf with ncbi orf finder</strike>
-* ORF: start codon should be ATG- this is an additional validation
+* <strike>ORF: start codon should be ATG- this is an additional validation</strike>
 * add function parameter for choosing among codon translation tables
 * check the main ORF:the 5 cases (see hangout from 30/07/2013)
 * make a new validation as a wrapper over emboss orf finding tool
