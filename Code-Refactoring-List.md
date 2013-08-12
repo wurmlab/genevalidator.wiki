@@ -32,8 +32,8 @@ Output:<br>
 HTMLOutput.new(report)<br>
 ConsoleOutput.new(report)<br>
 GraphOutput.new(report)<br></strike>
-* Y: write nicer code for html output with Twitter Bootstrap and write the html in code with Ruby ERB.
-* CSS folder
+* <strike>Y: write nicer code for html output with Twitter Bootstrap and write the html in code with Ruby ERB.</strike>
+* <strike>CSS folder</strike>
 * <strike>A: I would also `FooValidation.run(prediction, hits)` instead of
 `FooValidation.run(hits, prediction)`.  The former reads as "validate
 prediction against these hits".</strike>
