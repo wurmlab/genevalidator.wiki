@@ -38,6 +38,6 @@ GraphOutput.new(report)<br></strike>
 `FooValidation.run(hits, prediction)`.  The former reads as "validate
 prediction against these hits".</strike>
 * generate documentation with another template
-* Rake tasks can be namespaced.  So this is also an option:<br>
+* A: Rake tasks can be namespaced.  So this is also an option:<br>
 rake test     -> rake test:unit<br>
 rake output -> rake test:tool<br>
