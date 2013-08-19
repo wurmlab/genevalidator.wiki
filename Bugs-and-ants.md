@@ -38,3 +38,4 @@ Some bugs and TODOs:
 * xml_length is in fact the length of the protein sequence (variable name is not properly chosen)
 * some files are generated during unit testing are are not deleted afterwards
 * <strike> there's a bug with html table header description </strike>
+* specific options for mafft 
