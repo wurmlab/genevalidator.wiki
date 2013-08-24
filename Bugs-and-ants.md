@@ -39,5 +39,5 @@ Some bugs and TODOs:
 * some files are generated during unit testing are are not deleted afterwards
 * <strike> there's a bug with html table header description </strike>
 * specific options for mafft 
-* I modified the original bootstrap.css
+* <strike>I modified the original bootstrap.css</strike>
 * raise exception if expected and result are not initialized - validationReport
