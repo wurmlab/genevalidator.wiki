@@ -40,3 +40,4 @@ Some bugs and TODOs:
 * <strike> there's a bug with html table header description </strike>
 * specific options for mafft 
 * I modified the original bootstrap.css
+* raise exception if expected and result are not initialized - validationReport
