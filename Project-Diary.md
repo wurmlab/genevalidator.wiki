@@ -268,14 +268,12 @@ https://github.com/monicadragan/gene_prediction/wiki/Bugs-and-ants
 </tr>
 <tr>
          <td><ul></ul></td>
-         <td><b>Deliverable 1</b><ul>
-<li>Extend the tool to accept prediction in GFF3 and FASTA format
-<li>Perform BLAST searching for each sequence type (gene/protein) from the Ruby application (use BioRuby's BLAST wrapper )
-<li>Setup BLAST databases
-<li>Create new input test data sets
-<li>Try & Test & Write Documentation
+         <td>
+<ul>
+<li>test 2 releases of predictions from zebra fish and argentine ant and plot the results in a way that highlights the (expected) improvements in the more recent releases.
+<li> started to generate plots with d3 javascript (this will replace the current plors in R and make the tool faster)
 </ul></td>
-         <td><ul></ul></td>
+         <td><ul>There was not much difference between the two releases (we would need the exact curated ones to compare the results). Contact one of the biologist biocurators.</ul></td>
          <td><ul></ul></td>
 </tr>
 
@@ -286,11 +284,9 @@ https://github.com/monicadragan/gene_prediction/wiki/Bugs-and-ants
 <tr>
          <td><ul></ul></td>
          <td><ul>
-<li>Continue with BLAST
-<li>Automatically adjust BLAST parameters
-<li>Try & Test & Write Documentation
+Integrate the plots in the html output (generated from the ruby code). Generate 3 types of json files corresponding to the data for the 3 plot functions: scatter plot, lines and bar plots.
 </ul></td>
-         <td><ul></ul></td>
+         <td><ul>D3js plots cannot be vizualized from Chrom browser unless you disable security walls. Possible solution: create a local webserver from python.</ul></td>
          <td><ul></ul></td>
 </tr>
 
@@ -301,13 +297,11 @@ https://github.com/monicadragan/gene_prediction/wiki/Bugs-and-ants
 <tr>
          <td><ul></ul></td>
          <td><ul>
-<li> Add functionality for using new reference databases specified by the user
-<li> Add online tutorials, packaging as a RubyGem
-<li> Try & Test & Write Documentation
+ - add functionality for tabular blast input
 
 </ul></td>
          <td><ul></ul></td>
-         <td><ul></ul></td>
+         <td><ul>This will avoid the time consuming local alignment that the xml blast output contains. local alignment will be done on the spot when needed (in duplication and alignment validations)</ul></td>
 </tr>
 
 <tr>
@@ -318,7 +312,9 @@ https://github.com/monicadragan/gene_prediction/wiki/Bugs-and-ants
          <td>
 <b>Suggested pencils down</b>
 <ul>
-<li>Testing & Documentation
+<li>Started a list of things that have to be done:
+https://docs.google.com/document/d/1dBPdSOY5x48G8ve-xU97oByNJYOAolXewsfx5FDnQoI/edit
+<li> fixed: graph beautification, made CLI easier to used, covered most of the exceptions, added missing unit tests. 
 </ul></td>
          <td><ul></ul></td>
          <td><ul></ul></td>
@@ -327,7 +323,7 @@ https://github.com/monicadragan/gene_prediction/wiki/Bugs-and-ants
 <tr>
          <th colspan="4">Week 12: 16-20 September</th>
 </tr>
-         <th colspan="4"><b>Code review.</b></th>
+         <th colspan="4"><b>Continue fixing bugs from the list and add unit tests.</b></th>
 
 <tr>
          <th colspan="4">Final: 23 September</th>
