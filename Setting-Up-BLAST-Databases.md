@@ -7,7 +7,7 @@ Choosing the right BLAST database is essential in order to obtain the best resul
 
 ## Download BLAST databases from NCBI
 
-GeneValidator contains a script ([ncbi-blast-dbs](https://github.com/yeban/ncbi-blast-dbs) that downloads pre-formatted BLAST databases from NCBI.
+GeneValidator contains a script ([ncbi-blast-dbs](https://github.com/yeban/ncbi-blast-dbs)) that downloads pre-formatted BLAST databases from NCBI.
 
 ```
 # To see available BLAST databases
