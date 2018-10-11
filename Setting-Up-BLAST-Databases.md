@@ -85,7 +85,7 @@ genevalidator -n NUM_THREADS -t BLAST_TAB_FILE -o 'qseqid sseqid sacc slen qstar
 
 # Using DIAMOND with GV
 
-[Diamond]() is a faster alternative to BLAST and as such can be used to speed up a GeneValidator analysis.
+[Diamond](https://github.com/bbuchfink/diamond) is a faster alternative to BLAST and as such can be used to speed up a GeneValidator analysis.
 
 Below is an example illustrating how Diamond output files can be passed to GeneValidator
 
