@@ -112,7 +112,7 @@ diamond blastp --db blast_db/swissprot --outfmt 5 --query exemplar_data/protein_
 # Requires prior installation of Samtools
 ./lib/ruby/bin.real/nokogiri -e 'puts @doc.css("Hit_id").map(&:content)' exemplar_data/protein_data.xml | xargs samtools faidx blast_db/uniprot_sprot.fasta > exemplar_data/protein_data.raw_sequences.fa
 
-genevalidator -r exemplar_data/protein_data.raw_sequences.fa -x exemplar_data/protein_data.xml exemplar_data/protein_data.fa 
+genevalidator -n 8 -m 4 -r exemplar_data/protein_data.raw_sequences.fa -x exemplar_data/protein_data.xml exemplar_data/protein_data.fa 
 ```
 
 
