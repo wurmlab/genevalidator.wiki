@@ -127,7 +127,7 @@ genevalidator -n 8 -m 4 -r exemplar_data/protein_data.raw_sequences.fa -x exempl
 2. Create BLAST database from the FASTA database file (needs to be the same one used for creating the DIAMOND database)
 
 ```bash
-# Create 
+# Create BLAST database
 makeblastdb -in blast_db/uniprot_sprot.fasta -dbtype prot -parse_seqids
 
 genevalidator -n 8 -m 4 -d blast_db/uniprot_sprot.fasta -x exemplar_data/protein_data.xml exemplar_data/protein_data.fa 
